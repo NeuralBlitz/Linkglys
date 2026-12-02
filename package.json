@@ -28,6 +28,6 @@
     "@qwen-code/qwen-code": "^0.18.4",
     "axios": "^1.16.1",
     "ollama": "^0.6.3",
-    "opencode-ai": "^1.15.4"
+    "opencode-ai": "^1.17.9"
   }
 }
